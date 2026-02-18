@@ -20,15 +20,15 @@ Students will build one of the following AI applications:
 
 ### Option A – AI Blog Generator
 
-Users enter a topic → AI generates a blog post → Saved to PostgreSQL → View past generations.
+Users enter a topic > AI generates a blog post > Saved to PostgreSQL > View past generations.
 
 ### Option B – AI Product Recommender
 
-Users describe what they’re looking for → AI suggests products → Store recommendation history.
+Users describe what they’re looking for > AI suggests products > Store recommendation history.
 
 ### Option C – AI Resume Bullet Generator
 
-Users enter job role + experience → AI generates resume bullets → Save history.
+Users enter job role + experience > AI generates resume bullets > Save history.
 
 Instructor can allow students to choose one.
 
